@@ -15,7 +15,6 @@ class Estadistica:
 def main():
     numeros = list(map(float, input("Ingresa 10 números separados por espacios: ").split()))
 
-    # Verificar que se ingresaron exactamente 10 números
     if len(numeros) != 10:
         print("Debes ingresar exactamente 10 números.")
         return
